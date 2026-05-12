@@ -1,0 +1,50 @@
+# Keil MDK
+*.uvguix.*
+*.uvgui.*
+*.scvd
+*.uvguix.*
+JLinkLog.txt
+JLinkSettings.ini
+*.uvguix.*
+*.iex
+*.axf
+*.htm
+*.dep
+*.lst
+*.map
+*.o
+*.d
+*.crf
+*.lnp
+*.plg
+*.tra
+*.Administrator
+*.uvguix.Administrator
+
+# Build outputs
+Output/
+Listing/
+Obj/
+List/
+DebugConfig/
+*.hex
+*.bin
+*.elf
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ZIP (keep source, not archive)
+*.zip
+*.rar
+*.7z
